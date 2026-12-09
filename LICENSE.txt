@@ -1,0 +1,17 @@
+Winnovative.Pdf.Next Client SDK for Go
+Copyright (c) Winnovative Software. All rights reserved.
+
+This software is licensed, not sold. Its use is governed by the Winnovative.Pdf.Next License
+Agreement:
+
+    https://www.winnovative-software.com/license-agreement
+
+The agreement covers development, deployment and redistribution rights, the evaluation
+mode, and the support and warranty terms. A copy is delivered with your license purchase;
+the address above always carries the current text.
+
+This client library contains no third-party code and has no dependencies beyond the Go
+standard library. It communicates with the Winnovative PDF Next Self-hosted Service, which is licensed
+under the same agreement.
+
+Questions about licensing: support@winnovative-software.com
