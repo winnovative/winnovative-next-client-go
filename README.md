@@ -2,6 +2,8 @@
 
 The native Winnovative.Pdf.Next classes over the Winnovative PDF Next Self-hosted Service, for Go applications. Same class and member names, constructors and default values as the library, in Go spelling: point the connection at the service, drop the licensing call, and the rest of the code reads like the native one. Go 1.24 or later, standard library only.
 
+Where to read more: the [Go guide](https://www.winnovative-software.com/help/winnovative-pdf-next-dotnet/html/getting-started-in-go.htm) and the [API reference](https://www.winnovative-software.com/help/winnovative-pdf-next-client-go/index.html) on winnovative-software.com.
+
 ```
 go get github.com/winnovative/winnovative-next-client-go/v21
 ```
@@ -110,6 +112,14 @@ fromTags := winnovativenext.NewTaggedPdfToMarkdownConverter()
 text, err := fromTags.ConvertToMarkdown(tagged)
 usedTags := fromTags.DocumentStructureUsed
 ```
+
+## Documentation
+
+- [API reference of the `winnovativenext` package](https://www.winnovative-software.com/help/winnovative-pdf-next-client-go/index.html): all its types, functions and constants, the main types with an example.
+- [Getting Started with Winnovative PDF Next in Go](https://www.winnovative-software.com/help/winnovative-pdf-next-dotnet/html/getting-started-in-go.htm): the module, the connection to the service and a first conversion.
+- [Use the code samples of the documentation in Go](https://www.winnovative-software.com/help/winnovative-pdf-next-dotnet/html/use-the-code-samples-in-other-languages.htm): how the C# samples of the Winnovative PDF Next documentation read in Go. The option names are the same.
+- [Winnovative PDF Next for Go](https://www.winnovative-software.com/winnovative-pdf-next-client-go), the page of this module, and the [Winnovative PDF Next Self-hosted Service](https://www.winnovative-software.com/winnovative-pdf-next-service) it works with, started in Docker or installed on Windows, Linux and macOS.
+- [Go example program](https://github.com/winnovative/winnovative-next-samples/tree/main/service-clients/go) in the samples repository, ready to build and run.
 
 ## Samples
 
